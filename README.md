@@ -4,7 +4,7 @@ A full-stack application that helps financial advisors manage and understand the
 
 ## Live Demo
 
-> _Placeholder — add your hosted application link here after deployment._
+> https://ft-dashboard-theta.vercel.app/
 
 ---
 
